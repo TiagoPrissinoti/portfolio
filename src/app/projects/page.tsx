@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <PageWrapper>
-      <section className="py-20 lg:py-24">
+      <section className="py-16 sm:py-20 lg:py-24">
         <Container>
           <div className="space-y-12">
             <header className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b pb-8">

@@ -38,7 +38,7 @@ export function ProjectCard({ project }: { project: Project }) {
             ))}
           </div>
 
-          <div className="flex flex-wrap gap-3">
+          <div className="grid gap-3 min-[360px]:flex min-[360px]:flex-wrap">
             <Button asChild size="sm">
               <a href={github} target="_blank" rel="noopener noreferrer">
                 <Github aria-hidden="true" />

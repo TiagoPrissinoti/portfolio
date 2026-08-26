@@ -18,7 +18,7 @@ const fadeUp = {
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden py-24 sm:py-32">
+    <section className="relative overflow-hidden py-16 sm:py-32">
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,_var(--tw-gradient-stops))] from-muted via-transparent to-transparent" />
 
       <Container>
@@ -47,7 +47,7 @@ export function Hero() {
             <p className="font-mono text-sm uppercase tracking-[0.2em] text-muted-foreground">
               {siteConfig.role}
             </p>
-            <h1 className="max-w-3xl text-5xl font-extrabold tracking-[-0.045em] sm:text-7xl">
+            <h1 className="max-w-3xl text-[2.75rem] font-extrabold leading-[1.05] tracking-[-0.045em] min-[360px]:text-5xl sm:text-7xl">
               Construo produtos web do front-end ao back-end.
             </h1>
 

@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <PageWrapper>
       <Hero />
-      <section className="border-y bg-muted/25 py-20 sm:py-24" aria-labelledby="featured-projects">
+      <section className="border-y bg-muted/25 py-16 sm:py-24" aria-labelledby="featured-projects">
         <Container>
           <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div className="space-y-3">
@@ -36,9 +36,9 @@ export default function Home() {
         </Container>
       </section>
 
-      <section className="py-20 sm:py-24">
+      <section className="py-16 sm:py-24">
         <Container>
-          <div className="flex flex-col justify-between gap-8 rounded-3xl border bg-card p-8 sm:flex-row sm:items-center sm:p-10">
+          <div className="flex flex-col justify-between gap-8 rounded-3xl border bg-card p-6 sm:flex-row sm:items-center sm:p-10">
             <div className="max-w-2xl space-y-3">
               <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Tem um desafio para resolver?</h2>
               <p className="text-muted-foreground">

@@ -25,7 +25,7 @@ export default function ContactPage() {
 
   return (
     <PageWrapper>
-      <section className="py-24">
+      <section className="py-16 sm:py-24">
         <Container>
           <div className="space-y-16">
             <header className="mx-auto max-w-2xl space-y-4 text-center">
@@ -72,7 +72,7 @@ export default function ContactPage() {
                 )}
               </Button>
 
-              <div className="grid grid-cols-2 gap-4 pt-2">
+              <div className="grid grid-cols-1 gap-4 pt-2 min-[360px]:grid-cols-2">
                 <Button asChild variant="secondary" size="lg" className="group hover:bg-foreground hover:text-background transition-colors">
                   <a href={siteConfig.links.github} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                     <Github className="h-5 w-5" />

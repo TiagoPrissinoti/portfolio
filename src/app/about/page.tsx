@@ -15,7 +15,7 @@ export default function AboutPage() {
 
   return (
     <PageWrapper>
-      <section className="py-20 lg:py-24">
+      <section className="py-16 sm:py-20 lg:py-24">
         <Container>
           <div className="mx-auto max-w-4xl space-y-16">
             <header className="space-y-4">
