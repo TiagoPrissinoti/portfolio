@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfólio — Tiago Simari
 
-## Getting Started
+Portfólio profissional construído com Next.js, TypeScript e Tailwind CSS.
 
-First, run the development server:
+## Executar localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Adicionar um projeto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Todos os projetos ficam em `src/lib/projects.ts`. Para publicar um novo, adicione um item ao array `projects`:
 
-## Learn More
+```ts
+{
+  slug: "nome-do-projeto",
+  title: "Nome do projeto",
+  description: "Explique o problema resolvido e o que foi desenvolvido.",
+  category: "Aplicação full stack",
+  techs: ["Next.js", "TypeScript"],
+  github: "https://github.com/usuario/repositorio",
+  link: "https://projeto.com", // link do projeto publicado
+  featured: true,              // exibe também na página inicial
+  status: "Concluído",
+},
+```
 
-To learn more about Next.js, take a look at the following resources:
+O TypeScript valida os campos. A listagem, a contagem e os botões são atualizados automaticamente. Se o projeto ainda não estiver publicado, deixe `link: ""`; o botão ficará oculto.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Atualizar dados pessoais
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Nome, cargo, e-mail, links, navegação e stack principal estão centralizados em `src/lib/site.ts`.
 
-## Deploy on Vercel
+## Verificação
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+npm run build
+```
