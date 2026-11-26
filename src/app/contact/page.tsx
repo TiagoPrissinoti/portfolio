@@ -21,7 +21,7 @@ export default function ContactPage() {
     }
   }
 
-  const emailUrl = `mailto:${email}?subject=Contato via Portfólio`
+  const emailUrl = `mailto:${email}?subject=${encodeURIComponent("Contato via Portfólio")}`
 
   return (
     <PageWrapper>
@@ -32,8 +32,8 @@ export default function ContactPage() {
               <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
                 Vamos conversar?
               </h1>
-              <p className="text-muted-foreground text-lg italic">
-                Grandes projetos começam com um simples olá.
+              <p className="text-muted-foreground text-lg">
+                Entre em contato para conversar sobre projetos e oportunidades em desenvolvimento de software.
               </p>
             </header>
 
@@ -56,7 +56,7 @@ export default function ContactPage() {
                 size="lg" 
                 onClick={copyToClipboard}
                 className={`flex items-center justify-center gap-3 h-14 border-dashed transition-all duration-300 ${
-                  copied ? "border-green-500 bg-green-50/50 text-green-600 dark:bg-green-950/20" : ""
+                  copied ? "border-green-600 bg-green-50 text-green-800 dark:bg-green-950/30 dark:text-green-300" : ""
                 }`}
               >
                 {copied ? (
@@ -71,6 +71,7 @@ export default function ContactPage() {
                   </>
                 )}
               </Button>
+              <span role="status" className="sr-only">{copied ? "E-mail copiado." : ""}</span>
 
               <div className="grid grid-cols-1 gap-4 pt-2 min-[360px]:grid-cols-2">
                 <Button asChild variant="secondary" size="lg" className="group hover:bg-foreground hover:text-background transition-colors">

@@ -52,8 +52,8 @@ export function Hero() {
             </h1>
 
             <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-              Sou {siteConfig.name}. Transformo requisitos em aplicações funcionais,
-              com atenção à qualidade do código, experiência do usuário e evolução do produto.
+              Sou {siteConfig.name}, formado em {siteConfig.education.course} pela UNIUBE.
+              Desenvolvo aplicações web, integro sistemas e automatizo processos com inteligência artificial.
             </p>
           </motion.div>
 
@@ -75,7 +75,7 @@ export function Hero() {
 
           <motion.div variants={fadeUp} className="flex flex-wrap gap-x-6 gap-y-3 border-t pt-8">
               {siteConfig.stack.map((tech) => (
-                  <span key={tech} className="font-mono text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                  <span key={tech} className="font-mono text-sm font-semibold tracking-wide text-muted-foreground">
                     {tech}
                   </span>
               ))}

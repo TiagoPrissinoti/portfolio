@@ -15,14 +15,11 @@ export default function Home() {
         <Container>
           <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div className="space-y-3">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-                Trabalho em prática
-              </p>
               <h2 id="featured-projects" className="text-3xl font-bold tracking-tight sm:text-4xl">
                 Projetos em destaque
               </h2>
               <p className="max-w-xl text-muted-foreground">
-                Aplicações que demonstram decisões de produto, desenvolvimento full stack e organização de código.
+                Um e-commerce para o varejo, uma automação de atendimento com IA e um site institucional.
               </p>
             </div>
             <Button asChild variant="ghost">
@@ -32,7 +29,7 @@ export default function Home() {
               </Link>
             </Button>
           </div>
-          <ProjectsGrid projects={featuredProjects} />
+          <ProjectsGrid projects={featuredProjects} heading="h3" />
         </Container>
       </section>
 
@@ -40,9 +37,9 @@ export default function Home() {
         <Container>
           <div className="flex flex-col justify-between gap-8 rounded-3xl border bg-card p-6 sm:flex-row sm:items-center sm:p-10">
             <div className="max-w-2xl space-y-3">
-              <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Tem um desafio para resolver?</h2>
+              <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Oportunidades e projetos</h2>
               <p className="text-muted-foreground">
-                Estou aberto a oportunidades de desenvolvimento e conversas sobre novos projetos.
+                Estou aberto a oportunidades de desenvolvimento front-end, back-end e full stack.
               </p>
             </div>
             <Button asChild size="lg" className="shrink-0 rounded-full">

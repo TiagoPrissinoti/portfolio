@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { Geist, Geist_Mono } from "next/font/google"
+import localFont from "next/font/local"
 import "./globals.css"
 import { cn } from "@/lib/utils"
 import { Navbar } from "@/components/navbar"
@@ -7,14 +7,17 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { siteConfig } from "@/lib/site"
 import { SiteFooter } from "@/components/site-footer"
 
-const geistSans = Geist({
+const geistSans = localFont({
+  src: "./fonts/geist.woff2",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  weight: "100 900",
 })
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: "./fonts/geist-mono.woff2",
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: "100 900",
+  adjustFontFallback: false,
 })
 
 export const metadata: Metadata = {
@@ -23,6 +26,19 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
+  authors: [{ name: siteConfig.name }],
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: `Portfólio de ${siteConfig.name}`,
+    title: `${siteConfig.name} | ${siteConfig.role}`,
+    description: siteConfig.description,
+  },
+  twitter: {
+    card: "summary",
+    title: `${siteConfig.name} | ${siteConfig.role}`,
+    description: siteConfig.description,
+  },
 }
 
 export default function RootLayout({
@@ -40,8 +56,14 @@ export default function RootLayout({
         )}
       >
         <ThemeProvider>
+          <a
+            href="#conteudo"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-60 focus:rounded-md focus:bg-background focus:px-4 focus:py-2"
+          >
+            Ir para o conteúdo
+          </a>
           <Navbar />
-          <main>{children}</main>
+          <main id="conteudo" tabIndex={-1} className="scroll-mt-20">{children}</main>
           <SiteFooter />
         </ThemeProvider>
       </body>
