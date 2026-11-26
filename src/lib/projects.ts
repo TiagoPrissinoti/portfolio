@@ -13,6 +13,7 @@ export type Project = {
   image?: {
     src: string
     alt: string
+    fit?: "contain" | "cover"
   }
   status?: string
   featured?: boolean
@@ -52,6 +53,11 @@ export const projects = [
       "Testes automatizados dos principais fluxos de atendimento",
     ],
     techs: ["n8n", "OpenAI API", "JavaScript", "Google Sheets API", "Webhooks", "JSON"],
+    image: {
+      src: "/projects/automacao-atendimento.webp",
+      alt: "Chat de demonstração da Clínica Bella Estética com um pedido de agendamento e a assistente perguntando o dia e o horário",
+      fit: "contain",
+    },
     featured: true,
   },
   {

@@ -51,7 +51,7 @@ export function ProjectCard({
                 alt={image.alt}
                 fill
                 sizes={primary ? "(min-width: 1024px) 926px, 100vw" : "(min-width: 1024px) 426px, (min-width: 768px) 50vw, 100vw"}
-                className="object-cover object-top"
+                className={image.fit === "contain" ? "object-contain" : "object-cover object-top"}
               />
             </div>
           )}
