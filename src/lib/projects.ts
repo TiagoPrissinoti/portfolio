@@ -87,6 +87,10 @@ export const projects = [
       "Chamadas para ação e links de contato via WhatsApp e Instagram",
     ],
     techs: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Motion"],
+    image: {
+      src: "/projects/landing-page-estetica.webp",
+      alt: "Página inicial da Clínica Royal, com menu de navegação, retrato editorial e botão de agendamento",
+    },
     links: { github: "https://github.com/TiagoPrissinoti/estetica-landing-template" },
   },
   {
